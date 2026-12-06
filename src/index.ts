@@ -30,6 +30,7 @@ export interface ServeStaticSettings {
   include?: string[];
   exclude?: string[];
   public?: boolean;
+  prefix?: string;
 }
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
