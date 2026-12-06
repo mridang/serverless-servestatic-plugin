@@ -28,7 +28,7 @@ async function readLambdaSource(): Promise<string> {
 export type ServeStaticMode = 'copy' | 'sync';
 
 /** The `servestatic` block of the service's `custom` section. */
-export interface ServeStaticSettings {
+interface ServeStaticSettings {
   include?: string[];
   exclude?: string[];
   public?: boolean;
