@@ -90,7 +90,7 @@ class ServerlessServeStaticPlugin implements Plugin {
     this.settings = parseSettings(custom);
   }
 
-  async upload(key: 'index.html' | 'robots.txt', size?: number, force?: boolean | string): Promise<void> {
+  async upload(key: 'index.html' | 'robots.txt', size?: number, force?: boolean | string): Promise<unknown> {
     this.logging.log.info(key);
   }
 
