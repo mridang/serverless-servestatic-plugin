@@ -30,7 +30,7 @@ export interface ServeStaticSettings {
   include?: string[];
   exclude?: string[];
   public?: boolean;
-  mode?: 'copy' | 'link';
+  mode?: 'copy' | 'link' | 'move';
 }
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
