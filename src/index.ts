@@ -35,6 +35,10 @@ interface ServeStaticSettings {
   mode?: ServeStaticMode;
 }
 
+export interface Labelled {
+  label: string;
+}
+
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null;
 
