@@ -48,7 +48,7 @@ export interface Tagged<T extends string, U = string> {
   value: T;
 }
 
-export const DEFAULT_PREFIX = 'static';
+export const DEFAULT_PREFIX_NAME = 'static';
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null;
