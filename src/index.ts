@@ -31,7 +31,7 @@ export type ServeStaticMode = 'copy' | 'sync';
 export interface ServeStaticSettings {
   include?: string[];
   exclude?: string[];
-  public?: boolean;
+  public?: boolean | string;
   mode?: ServeStaticMode;
 }
 
