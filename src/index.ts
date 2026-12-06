@@ -88,6 +88,7 @@ class ServerlessServeStaticPlugin implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-servestatic-plugin';
   public readonly label: string = 'servestatic';
+  public static version: string = '1';
   public readonly stage: string;
 
   constructor(
