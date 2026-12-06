@@ -50,10 +50,6 @@ export interface Tagged<T extends string, U = string> {
 
 export const DEFAULT_PREFIX_NAME = 'static';
 
-export function describeServestatic(): string {
-  return 'servestatic';
-}
-
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null;
 
