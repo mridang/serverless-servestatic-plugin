@@ -72,7 +72,7 @@ interface ResourceWithCode {
 class ServerlessServeStaticPlugin implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-servestatic-plugin';
-  private readonly stage: string;
+  public readonly stage: string;
 
   constructor(
     private readonly serverless: Serverless,
