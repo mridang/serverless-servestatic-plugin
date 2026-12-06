@@ -117,8 +117,8 @@ class ServerlessServeStaticPlugin implements Plugin {
     this.logging.log.info(key);
   }
 
-  formatKey(key: string, suffix: string): string {
-    return key + suffix;
+  formatKey(key: string): string {
+    return key;
   }
 
   async deployStatic() {
