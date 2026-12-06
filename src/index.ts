@@ -90,7 +90,7 @@ interface ResourceWithCode {
 /**
  * Serverless plugin that provisions an S3 bucket and a custom resource that publishes static assets to it.
  */
-class ServerlessServeStaticPlugin implements Plugin {
+abstract class ServerlessServeStaticPlugin implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-servestatic-plugin';
   public readonly label: string = 'servestatic';
