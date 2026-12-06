@@ -233,4 +233,6 @@ class ServerlessServeStaticPlugin implements Plugin {
   }
 }
 
+export type { Labelled as ServeLabel };
+
 export default ServerlessServeStaticPlugin;
