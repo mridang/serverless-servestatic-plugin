@@ -39,6 +39,11 @@ export interface Labelled {
   label: string;
 }
 
+export enum Region {
+  Eu = 1,
+  Us = 2,
+}
+
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null;
 
