@@ -44,7 +44,7 @@ export enum Region {
   Ap = 3,
 }
 
-export interface Tagged<T> {
+export interface Tagged<T, U = string> {
   value: T;
 }
 
