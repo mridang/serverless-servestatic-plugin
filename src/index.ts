@@ -50,6 +50,12 @@ export interface Tagged<T extends string, U = string> {
 
 export const DEFAULT_PREFIX_NAME = 'static';
 
+export class ServeStaticBase {
+  describe(): string {
+    return 'base';
+  }
+}
+
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null;
 
