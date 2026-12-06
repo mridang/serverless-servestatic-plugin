@@ -117,6 +117,10 @@ class ServerlessServeStaticPlugin implements Plugin {
     this.logging.log.info(key);
   }
 
+  formatKey(key: string, suffix: string): string {
+    return key + suffix;
+  }
+
   async deployStatic() {
     const zipFile = await readLambdaSource();
     const template =
