@@ -90,6 +90,10 @@ class ServerlessServeStaticPlugin implements Plugin {
     this.settings = parseSettings(custom);
   }
 
+  async upload(key: string): Promise<void> {
+    this.logging.log.info(key);
+  }
+
   async deployStatic() {
     const zipFile = await readLambdaSource();
     const template =
