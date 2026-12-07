@@ -26,7 +26,7 @@ async function readLambdaSource(): Promise<string> {
 }
 
 /** The `servestatic` block of the service's `custom` section. */
-interface ServeStaticSettings {
+export interface ServeStaticSettings {
   include?: string[];
   exclude?: string[];
   public?: boolean;
