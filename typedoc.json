@@ -1,0 +1,6 @@
+{
+  "entryPoints": ["src/index.ts"],
+  "out": "build/docs",
+  "intentionallyNotExported": ["Plugin", "Plugin.Hooks", "Plugin.Logging"],
+  "treatWarningsAsErrors": true
+}
