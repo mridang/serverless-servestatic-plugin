@@ -26,7 +26,7 @@ async function readLambdaSource(): Promise<string> {
 }
 
 /** The `servestatic` block of the service's `custom` section. */
-export interface ServeStaticSettings {
+export interface ServeStaticOptions {
   include?: string[];
   exclude?: string[];
   public?: boolean;
@@ -43,7 +43,7 @@ const isStringArray = (value: unknown): value is string[] =>
  * @param custom - The untyped `custom` section of the service.
  * @returns The settings that were present with the expected type.
  */
-function parseSettings(custom: unknown): ServeStaticSettings {
+function parseSettings(custom: unknown): ServeStaticOptions {
   if (!isRecord(custom) || !isRecord(custom.servestatic)) {
     return {};
   }
@@ -63,7 +63,7 @@ interface ResourceWithCode {
   };
 }
 
-class ServerlessServeStaticPlugin implements Plugin {
+class ServerlessServeStaticPluginV2 implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-servestatic-plugin';
   private readonly stage: string;
@@ -72,7 +72,7 @@ class ServerlessServeStaticPlugin implements Plugin {
     private readonly serverless: Serverless,
     private readonly options: Serverless.Options,
     private readonly logging: Plugin.Logging,
-    private readonly settings: ServeStaticSettings,
+    private readonly settings: ServeStaticOptions,
   ) {
     this.hooks = {
       'after:aws:package:finalize:mergeCustomProviderResources':
@@ -207,4 +207,4 @@ class ServerlessServeStaticPlugin implements Plugin {
   }
 }
 
-export default ServerlessServeStaticPlugin;
+export default ServerlessServeStaticPluginV2;
